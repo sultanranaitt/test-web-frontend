@@ -5,6 +5,8 @@ export interface Employee {
   class: string;
   subject: string;
   attendance: string;
+  position?: string;
+  department?: string;
   createdAt: string;
 }
 

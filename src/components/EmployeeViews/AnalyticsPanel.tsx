@@ -11,9 +11,9 @@ const AnalyticsPanel: React.FC<AnalyticsPanelProps> = ({ employees }) => {
 
   // Calculate analytics
   const totalEmployees = employees.length;
-  const avgAttendance = Math.round(employees.reduce((sum, emp) => sum + emp.attendance, 0) / totalEmployees);
-  const highPerformers = employees.filter(emp => emp.attendance >= 90).length;
-  const lowPerformers = employees.filter(emp => emp.attendance < 75).length;
+  const avgAttendance = Math.round(employees.reduce((sum, emp) => sum + Number(emp.attendance), 0) / totalEmployees);
+  const highPerformers = employees.filter(emp => Number(emp.attendance) >= 90).length;
+  const lowPerformers = employees.filter(emp => Number(emp.attendance) < 75).length;
 
   // Class distribution
   const classDistribution = employees.reduce((acc, emp) => {

@@ -7,7 +7,7 @@ import FlagModal from '../components/EmployeeViews/FlagModal';
 import ConfirmModal from '../components/EmployeeViews/ConfirmModal';
 import type { Employee } from '../types/employee';
 import { employeeService } from '../services/api';
-import { Users, Briefcase, TrendingUp, Award, ArrowRight, Grid, Layout, ArrowLeft, CheckCircle, Eye } from 'lucide-react';
+import { Users, Briefcase, TrendingUp, Award, Grid, Layout, ArrowLeft, CheckCircle } from 'lucide-react';
 
 const HomePage: React.FC = () => {
   const [selectedEmployee, setSelectedEmployee] = useState<Employee | null>(null);
